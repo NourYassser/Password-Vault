@@ -7,8 +7,32 @@
       "RelativeMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|solutionrelative:startup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|c:\\users\\nour_\\source\\repos\\password vault\\startup\\migrations\\20250913151243_startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|solutionrelative:startup\\migrations\\20250913151243_startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|c:\\users\\nour_\\source\\repos\\password vault\\startup\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|solutionrelative:startup\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|c:\\users\\nour_\\source\\repos\\password vault\\startup\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|solutionrelative:startup\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|c:\\users\\nour_\\source\\repos\\password vault\\startup\\dtos\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|solutionrelative:startup\\dtos\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|c:\\users\\nour_\\source\\repos\\password vault\\startup\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|solutionrelative:startup\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|c:\\users\\nour_\\source\\repos\\password vault\\startup\\models\\useraccounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|solutionrelative:startup\\models\\useraccounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|c:\\users\\nour_\\source\\repos\\password vault\\startup\\models\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|solutionrelative:startup\\models\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|c:\\users\\nour_\\source\\repos\\password vault\\startup\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5E53F9-994E-4A90-B66E-FC0BB566C23E}|StartUp\\StartUp.csproj|solutionrelative:startup\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,11 +42,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "StartUp\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "StartUp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:46:03.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountDto.cs",
+              "DocumentMoniker": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Dtos\\AccountDto.cs",
+              "RelativeDocumentMoniker": "StartUp\\Dtos\\AccountDto.cs",
+              "ToolTip": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Dtos\\AccountDto.cs",
+              "RelativeToolTip": "StartUp\\Dtos\\AccountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:36:01.769Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -30,24 +76,76 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Program.cs",
               "RelativeDocumentMoniker": "StartUp\\Program.cs",
-              "ToolTip": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Program.cs*",
-              "RelativeToolTip": "StartUp\\Program.cs*",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAwwDYAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Program.cs",
+              "RelativeToolTip": "StartUp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-13T15:15:42.71Z",
+              "WhenOpened": "2025-09-13T15:34:55.95Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "20250913151243_StartUp.cs",
-              "DocumentMoniker": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Migrations\\20250913151243_StartUp.cs",
-              "RelativeDocumentMoniker": "StartUp\\Migrations\\20250913151243_StartUp.cs",
-              "ToolTip": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Migrations\\20250913151243_StartUp.cs",
-              "RelativeToolTip": "StartUp\\Migrations\\20250913151243_StartUp.cs",
-              "ViewState": "AgIAAJkAAAAAAAAAAAAgwJsAAAA8AAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\UserRepo.cs",
+              "RelativeDocumentMoniker": "StartUp\\UserRepo.cs",
+              "ToolTip": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\UserRepo.cs",
+              "RelativeToolTip": "StartUp\\UserRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-13T15:12:45.618Z",
+              "WhenOpened": "2025-09-13T15:32:39.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "StartUp\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Services\\UserService.cs",
+              "RelativeToolTip": "StartUp\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:32:22.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserAccounts.cs",
+              "DocumentMoniker": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Models\\UserAccounts.cs",
+              "RelativeDocumentMoniker": "StartUp\\Models\\UserAccounts.cs",
+              "ToolTip": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Models\\UserAccounts.cs",
+              "RelativeToolTip": "StartUp\\Models\\UserAccounts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:26:26.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Models\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "StartUp\\Models\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Models\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "StartUp\\Models\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:25:28.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "StartUp\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\nour_\\source\\repos\\Password Vault\\StartUp\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "StartUp\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:24:57.414Z",
               "EditorCaption": ""
             }
           ]

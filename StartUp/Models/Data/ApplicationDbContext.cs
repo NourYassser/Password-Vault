@@ -6,5 +6,8 @@ namespace StartUp.Models.Data
     public class ApplicationDbContext : IdentityDbContext<ApplicationUser>
     {
         public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options) { }
+
+        public DbSet<UserAccounts> UserAccounts { get; set; }
+
     }
 }
